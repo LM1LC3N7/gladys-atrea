@@ -82,6 +82,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no terms or logo clause on https://www.atrea.eu (footer has only a privacy policy); logo from the site header https://www.atrea.eu/img/logo.svg; legal entity name not shown on the site, ATREA s.r.o. to be checked
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and `docker_image` (`ghcr.io/lm1lc3n7/gladys-atrea:0.1.0`); the
   manifest test checks the semver shape and that the four agree, never a

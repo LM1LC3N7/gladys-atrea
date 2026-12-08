@@ -184,3 +184,5 @@ Elle ne met jamais à jour le micrologiciel, ne change ni les réglages (sauf le
 programme : voir l’arrêt et le programme hebdomadaire plus haut), ni
 les programmes horaires, ni la température demandée, n’acquitte jamais les
 alarmes ni les filtres, ne lit pas les traductions de la page web.
+
+ATREA et son logo sont des marques de ATREA s.r.o. Cette intégration est non officielle, sans lien avec ATREA s.r.o. ni approuvée par ATREA s.r.o.

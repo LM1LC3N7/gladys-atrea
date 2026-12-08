@@ -72,3 +72,5 @@ Changed: the device, its features and the commands are the integration's own
 (no climate entity: a mode list, a fan power and a stop button); the alarm
 reset and filter acknowledgement buttons, the IN1/IN2/SA1 sensors, the air
 flows and the D1-D4 inputs are not used.
+
+ATREA and its logo are trademarks of ATREA s.r.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by ATREA s.r.o.

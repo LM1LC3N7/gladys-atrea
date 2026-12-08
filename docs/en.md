@@ -167,3 +167,5 @@ It never updates the firmware, never changes the settings (but the program:
 see the stop and the weekly program above), the schedules or the
 temperature asked, never resets the alarms nor acknowledges the
 filters, never reads the translations of the web page.
+
+ATREA and its logo are trademarks of ATREA s.r.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by ATREA s.r.o.

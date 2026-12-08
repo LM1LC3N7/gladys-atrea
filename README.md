@@ -82,3 +82,5 @@ Pages and registers ported from [pyatrea](https://github.com/JurajNyiri/pyatrea)
 (Apache-2.0), both by Juraj Nyíri; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This integration is
 licensed under the Apache License 2.0 ([LICENSE](LICENSE)).
+
+ATREA and its logo are trademarks of ATREA s.r.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by ATREA s.r.o.
